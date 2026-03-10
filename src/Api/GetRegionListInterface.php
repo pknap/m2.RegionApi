@@ -23,5 +23,5 @@ interface GetRegionListInterface
      * @param SearchCriteriaInterface|null $searchCriteria
      * @return RegionSearchResultInterface
      */
-    public function execute(SearchCriteriaInterface $searchCriteria = null): RegionSearchResultInterface;
+    public function execute(?SearchCriteriaInterface $searchCriteria = null): RegionSearchResultInterface;
 }

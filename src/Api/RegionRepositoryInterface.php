@@ -38,7 +38,7 @@ interface RegionRepositoryInterface
      * @param \Magento\Framework\Api\SearchCriteriaInterface|null $searchCriteria
      * @return \Eriocnemis\RegionApi\Api\Data\RegionSearchResultInterface
      */
-    public function getList(SearchCriteriaInterface $searchCriteria = null): RegionSearchResultInterface;
+    public function getList(?SearchCriteriaInterface $searchCriteria = null): RegionSearchResultInterface;
 
     /**
      * Validate region
